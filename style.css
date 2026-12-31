@@ -1,4 +1,5 @@
 :root {
+    /* theme colors */
     --dark-purple: #1e1329;
     --main-purple: #3a2746;
     --dark-pink: #ec6da2;
@@ -8,6 +9,7 @@
     --dark-yellow: #f3cd12;
     --light-yellow: #fbdb8b;
 }
+
 body {
     background-color: var(--main-purple);
     color: var(--light-pink);
@@ -25,6 +27,3 @@ a {
 hr {
     color: var(--dark-purple);
 }
-/* colors used,
-dark purple  #1e1329
-lighter purple #3a2746

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="custom_shapes" data-name="custom shapes" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #f07d31;
+      }
+
+      .cls-2 {
+        fill: #f5aa6a;
+      }
+    </style>
+  </defs>
+  <path class="cls-1" d="M.39,59.47C8.63,31.25,289.64,9.06,299.35,24.17s-91.58,247.62-124.26,256.36C149.01,287.51-8.87,91.18.39,59.47Z"/>
+  <path class="cls-2" d="M40.1,67.05c6.75-23.75,236.97-42.43,244.92-29.71,7.95,12.72-75.02,208.39-101.8,215.75-21.36,5.87-150.7-159.36-143.11-186.05Z"/>
+</svg>

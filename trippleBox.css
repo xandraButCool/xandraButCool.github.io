@@ -13,6 +13,8 @@
 
 .tripple-box h1 {
     color: var(--dark-purple);
+    margin: 0;
+    padding: 6px 0px 0px;
 }
 
 first{

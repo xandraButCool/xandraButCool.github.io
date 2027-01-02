@@ -28,6 +28,10 @@ h1 {
     font-style: bold;
 }
 
+h2 {
+    color: var(--dark-purple);
+}
+
 a {
     color: var(--dark-orange);
     text-decoration: none;
@@ -94,13 +98,3 @@ hr {
     display: block;
 }
 /*navbar class info end*/
-
-/* text info box class test start*/
-.test {
-    background-color: var(--light-pink);
-    border-radius: 8px;
-}
-
-.test img {
-    padding: 10px 10px;
-}

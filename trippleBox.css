@@ -1,0 +1,42 @@
+.tripple-box {
+    display: grid;
+    grid-template-areas:
+        "first second third";
+    grid-template-columns: 5fr 5fr 5fr;
+    column-gap: 10px;
+}
+
+.tripple-box img {
+    padding: 10px 10px;
+    float: center;
+}
+
+.tripple-box h1 {
+    color: var(--dark-purple);
+}
+
+first{
+    border-radius: 12px;
+    background-color: var(--light-pink);
+    padding: 0px 10px;
+    text-align: center;
+    color: var(--dark-purple);
+}
+
+second{
+    border-radius: 12px;
+    grid-area: second;
+    background-color: var(--light-pink);
+    padding: 0px 10px;
+    text-align: center;
+    color: var(--dark-purple);
+}
+
+third{
+    border-radius: 12px;
+    grid-area: third;
+    background-color: var(--light-pink);
+    padding: 0px 10px;
+    text-align: center;
+    color: var(--dark-purple);
+}

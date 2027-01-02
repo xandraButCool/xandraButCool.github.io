@@ -4,6 +4,18 @@
         "first second third";
     grid-template-columns: 5fr 5fr 5fr;
     column-gap: 10px;
+    row-gap: 10px;
+}
+
+/* Responsive layout - 
+makes the menu and the content sit on top of each other instead of next to each other */
+@media (max-width: 900px) {
+  .tripple-box {
+  grid-template-areas:
+    "first first first"
+    "second second second"
+    "third third third";
+    }
 }
 
 .tripple-box img {
@@ -11,10 +23,16 @@
     float: center;
 }
 
+.tripple-box a.intext {
+    color: var(--dark-purple);
+    text-decoration: underline;
+}
+
 .tripple-box h1 {
     color: var(--dark-purple);
     margin: 0;
     padding: 6px 0px 0px;
+    text-decoration: none;
 }
 
 first{

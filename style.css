@@ -28,6 +28,10 @@ h1 {
     font-style: bold;
 }
 
+h2 {
+    color: var(--dark-purple);
+}
+
 a {
     color: var(--dark-orange);
     text-decoration: none;
@@ -41,18 +45,15 @@ hr {
     color: var(--dark-purple);
 }
 
-/* navigation bar class below */
-header {
-    border-radius: 8px;
-}
-
+/* navigation bar class start */
 .navbar {
+    border-radius: 8px; /*navbar corner radius. px size is for both so multiply inteded size by 2 */
     background-color: var(--dark-purple);
     color: var(--dark-pink);
-    overflow: hidden;
+    overflow: hidden; /* ? */
 }
 
-.navbar a {
+.navbar a { /* navbar links start */
     float: right;
     font-size: 1.25em;
     color: var(--dark-pink);
@@ -65,7 +66,7 @@ header {
     color: var(--dark-purple);
 }
 
-.navbar a.active {
+.navbar a.active { /* navbar "active" (current page) link start */
     background-color: var(--light-yellow);
     color: var(--dark-purple);
     padding: 16px 12px;
@@ -78,15 +79,15 @@ header {
     color: var(--dark-purple);
     padding: 16px 12px;
     border: 4px solid var(--dark-yellow);
-}
+} /* navbar active and otherwise link end */
 
-.navbar img {
+.navbar img { /* logo */
     float: left;
     height: 40px;
     padding: 11px 16px;
 }
 
-.navbar span.page-title {
+.navbar span.page-title { /* big page heading */
     float: left;
     text-align: center;
     padding: 12px 0px;
@@ -96,3 +97,4 @@ header {
     font-size: 2em;
     display: block;
 }
+/*navbar class info end*/
